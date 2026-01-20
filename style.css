@@ -1,0 +1,102 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+    font-size: 1.2rem;
+}
+
+nav {
+    background: rgba(0, 0, 255, 0.811);
+    color: white;
+    height: 5vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 2rem;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+main {
+    background: linear-gradient(15deg, rgba(0, 119, 255, 1) 0%, rgba(83, 196, 138, 1) 68%, rgba(85, 197, 136, 1) 100%);
+    height: calc(100vh - 5vh);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    padding: 1rem 0;
+    /* background-color: red; */
+    max-width: 80vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+.btn {
+    height: 6rem;
+    width: 6rem;
+    text-align: center;
+    line-height: normal;
+    color: blue;
+    font-size: 5rem;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset,
+        rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+    padding: 0.2rem;
+
+    transition: all 200ms ease-in-out;
+}
+
+.btn:hover {
+    box-shadow: rgba(50, 50, 93, 0) 0px 30px 60px -12px inset,
+        rgba(0, 0, 0, 0) 0px 18px 36px -18px inset;
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+}
+
+
+.c-right h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.c-right .turn {
+    margin-right: 1rem;
+}
+
+.reset {
+    background-image: radial-gradient(100% 100% at 100% 0, #5adaff 0, #5468ff 100%);
+    border: 0;
+    border-radius: 6px;
+    box-shadow: rgba(45, 35, 66, .4) 0 2px 4px, rgba(45, 35, 66, .3) 0 7px 13px -3px, rgba(58, 65, 111, .5) 0 -3px 0 inset;
+    color: #fff;
+    cursor: pointer;
+    padding: 5px 16px;
+    font-size: 18px;
+    transition: box-shadow 40ms, transform 40ms;
+}
+
+.reset:hover {
+    box-shadow: rgba(45, 35, 66, .4) 0 4px 8px, rgba(45, 35, 66, .3) 0 7px 13px -3px, #3c4fe0 0 -3px 0 inset;
+    transform: translateY(-2px);
+}
+
+.reset:active {
+    box-shadow: #3c4fe0 0 3px 7px inset;
+    transform: translateY(0px);
+}
