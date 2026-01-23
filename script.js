@@ -33,7 +33,7 @@ function highlightCells(cells) {
 }
 // Reset UI colors
 function resetHighlights() {
-  btn.forEach(b => b.style.backgroundColor = "black");
+  btn.forEach(b => b.style.backgroundColor = "rgba(0, 0, 0, 0.4)");
 }
 
 
