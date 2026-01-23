@@ -3,7 +3,8 @@
     margin: 0;
     box-sizing: border-box;
 
-    font-size: 1.2rem;
+    /* border: 1px solid blue;   */
+    color: white;
 }
 
 nav {
@@ -21,8 +22,19 @@ nav ul {
 }
 
 main {
-    background: linear-gradient(15deg, rgba(0, 119, 255, 1) 0%, rgba(83, 196, 138, 1) 68%, rgba(85, 197, 136, 1) 100%);
+    background-image: url("./items/bimg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+        
     height: calc(100vh - 5vh);
+}
+
+.blur {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+
     display: flex;
     justify-content: center;
     align-items: center;
@@ -31,7 +43,7 @@ main {
 .container {
     padding: 1rem 0;
     /* background-color: red; */
-    max-width: 80vw;
+    max-width: 90vw;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -45,8 +57,8 @@ main {
 }
 
 .btn {
-    height: 6rem;
-    width: 6rem;
+    height: 7rem;
+    width: 7rem;
     text-align: center;
     line-height: normal;
     color: blue;
@@ -69,14 +81,21 @@ main {
     cursor: not-allowed;
 }
 
+.c-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
 
 .c-right h2 {
-    font-size: 2.5rem;
+    font-size: 3rem;
     margin-bottom: 0.5rem;
 }
 
 .c-right .turn {
     margin-right: 1rem;
+    font-size: 1.5rem;
 }
 
 .reset {
@@ -99,4 +118,149 @@ main {
 .reset:active {
     box-shadow: #3c4fe0 0 3px 7px inset;
     transform: translateY(0px);
+}
+
+
+
+/* 1024 <= screen <= 1280 */
+@media (min-width: 1024px) and (max-width: 1280px) {
+    .container {
+        gap: 2.5rem;
+    }
+    .btn {
+        height: 6rem;
+        width: 6rem;
+        font-size: 4.4rem;
+    }
+    .c-right h2 {
+        font-size: 2.7rem;
+    }
+    .c-right .turn {
+        font-size: 0.9rem;
+    }
+}
+
+
+/* 824 <= screen <= 1024px */
+@media (min-width: 824px) and (max-width: 1024px) {
+    .container {
+        gap: 2rem;
+    }
+    .btn {
+        height: 5rem;
+        width: 5rem;
+        font-size: 3.6rem;
+    }
+    .c-right h2 {
+        font-size: 2.5rem;
+    }
+    .c-right .turn {
+        font-size: 0.8rem;
+    }
+}
+
+/* 758 <= screen <= 824 */
+@media (min-width: 758px) and (max-width: 824px) {
+    .container {
+        gap: 2rem;
+    }
+    .btn {
+        height: 4.5rem;
+        width: 4.5rem;
+        font-size: 3rem;
+    }
+    .c-right h2 {
+        font-size: 2.2rem;
+    }
+    .c-right .turn {
+        font-size: 0.8rem;
+    }
+}
+
+/* 660 <= screen <= 758 */
+@media (min-width: 660px) and (max-width: 758px) {
+    .container {
+        gap: 1.8rem;
+    }
+    .btn {
+        height: 4rem;
+        width: 4rem;
+        font-size: 2.5rem;
+    }
+    .c-right h2 {
+        font-size: 2rem;
+    }
+    .c-right .turn {
+        font-size: 0.7rem;
+    }
+}
+
+/* 460 <= screen <= 660 */
+@media (min-width: 460px) and (max-width: 660px) {
+    .container {
+        flex-direction: column;
+        gap: 3.5rem;
+    }
+    .btn {
+        height: 5.5rem;
+        width: 5.5rem;
+        font-size: 4rem;
+    }
+    .c-right h2 {
+        font-size: 2.2rem;
+        text-align: center;
+    }
+    .c-right .turn {
+        font-size: 1.4rem;
+    }
+    .c-right {
+        align-items: center;
+    }
+}
+
+/* 348 <= screen <= 460 */
+@media (min-width: 348px) and (max-width: 460px) {
+    .container {
+        flex-direction: column;
+        gap: 3rem;
+        font-size: 1.5rem;
+    }
+    .btn {
+        height: 5rem;
+        width: 5rem;
+        font-size: 3.5rem;
+    }
+    .c-right h2 {
+        font-size: 1.7rem;
+        text-align: center;
+    }
+    .c-right .turn {
+        font-size: 1.2rem;
+    }
+    .c-right {
+        align-items: center;
+    }
+}
+
+/* screen <= 348 */
+@media (max-width: 348px) {
+    .container {
+        flex-direction: column;
+        gap: 5rem;
+    }
+    .btn {
+        height: 4rem;
+        width: 4rem;
+        font-size: 3rem;
+    }
+    .c-right h2 {
+        font-size: 1.4rem;
+        text-align: center;
+    }
+    .c-right .turn {
+        font-size: 0.9rem;
+    }
+    .c-right {
+        align-items: center;
+    }
 }
