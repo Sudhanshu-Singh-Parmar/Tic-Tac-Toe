@@ -26,7 +26,7 @@ main {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-        
+
     height: calc(100vh - 5vh);
 }
 
@@ -53,7 +53,22 @@ main {
 .grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 5px;
+    /* gap: 5px; */
+}
+
+.bb {
+    border-bottom: 0.3rem solid white;
+    border-top: none;
+}
+.br {
+    border-right: 0.3rem solid white;
+    border-left: none;
+}
+.b-right-none {
+    border-right: none;
+}
+.b-bottom-none {
+    border-bottom: none;
 }
 
 .btn {
@@ -61,10 +76,9 @@ main {
     width: 7rem;
     text-align: center;
     line-height: normal;
-    color: blue;
+    
+    color: white;
     font-size: 5rem;
-    border: none;
-    background-color: rgb(255, 255, 255);
     box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset,
         rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
     padding: 0.2rem;
@@ -122,19 +136,26 @@ main {
 
 
 
+
+
+
 /* 1024 <= screen <= 1280 */
 @media (min-width: 1024px) and (max-width: 1280px) {
     .container {
         gap: 2.5rem;
     }
+
     .btn {
         height: 6rem;
         width: 6rem;
         font-size: 4.4rem;
+        background-color: yellow;
     }
+
     .c-right h2 {
         font-size: 2.7rem;
     }
+
     .c-right .turn {
         font-size: 0.9rem;
     }
@@ -146,14 +167,18 @@ main {
     .container {
         gap: 2rem;
     }
+
     .btn {
         height: 5rem;
         width: 5rem;
         font-size: 3.6rem;
+        background-color: yellow;
     }
+
     .c-right h2 {
         font-size: 2.5rem;
     }
+
     .c-right .turn {
         font-size: 0.8rem;
     }
@@ -164,14 +189,18 @@ main {
     .container {
         gap: 2rem;
     }
+    
+
     .btn {
         height: 4.5rem;
         width: 4.5rem;
         font-size: 3rem;
     }
+
     .c-right h2 {
         font-size: 2.2rem;
     }
+
     .c-right .turn {
         font-size: 0.8rem;
     }
@@ -182,14 +211,17 @@ main {
     .container {
         gap: 1.8rem;
     }
+
     .btn {
         height: 4rem;
         width: 4rem;
         font-size: 2.5rem;
     }
+
     .c-right h2 {
         font-size: 2rem;
     }
+
     .c-right .turn {
         font-size: 0.7rem;
     }
@@ -201,18 +233,22 @@ main {
         flex-direction: column;
         gap: 3.5rem;
     }
+
     .btn {
         height: 5.5rem;
         width: 5.5rem;
         font-size: 4rem;
     }
+
     .c-right h2 {
         font-size: 2.2rem;
         text-align: center;
     }
+
     .c-right .turn {
         font-size: 1.4rem;
     }
+
     .c-right {
         align-items: center;
     }
@@ -225,18 +261,22 @@ main {
         gap: 3rem;
         font-size: 1.5rem;
     }
+
     .btn {
         height: 5rem;
         width: 5rem;
         font-size: 3.5rem;
     }
+
     .c-right h2 {
         font-size: 1.7rem;
         text-align: center;
     }
+
     .c-right .turn {
         font-size: 1.2rem;
     }
+
     .c-right {
         align-items: center;
     }
@@ -248,18 +288,22 @@ main {
         flex-direction: column;
         gap: 5rem;
     }
+
     .btn {
         height: 4rem;
         width: 4rem;
         font-size: 3rem;
     }
+
     .c-right h2 {
         font-size: 1.4rem;
         text-align: center;
     }
+
     .c-right .turn {
         font-size: 0.9rem;
     }
+
     .c-right {
         align-items: center;
     }

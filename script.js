@@ -28,12 +28,12 @@ function highlightCells(cells) {
   cells.forEach(([row, col]) => {
     const btnId = `cell-${row}${col}`;
     const cellBtn = document.getElementById(btnId);
-    cellBtn.style.backgroundColor = "#90ee90"; // light green
+    cellBtn.style.backgroundColor = "#90ee90";
   });
 }
 // Reset UI colors
 function resetHighlights() {
-  btn.forEach(b => b.style.backgroundColor = "white");
+  btn.forEach(b => b.style.backgroundColor = "black");
 }
 
 
