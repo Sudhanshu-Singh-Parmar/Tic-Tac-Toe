@@ -139,7 +139,7 @@ main {
 }
 
 
-@media (max-width: 448px) {
+@media (max-width: 668px) {
     .container {
         flex-direction: column;
     }
@@ -157,7 +157,7 @@ main {
         font-size: 3.5vw;
     }
     .reset {
-        font-size: 3vw;
+        font-size: 4.5vw;
     }
 }
 
