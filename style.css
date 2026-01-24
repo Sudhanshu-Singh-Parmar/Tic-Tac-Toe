@@ -8,16 +8,21 @@
 }
 
 nav {
-    background: rgba(0, 0, 255, 0.811);
-    color: white;
-    height: 5vh;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    padding-left: 2.5vw;
-    font-family: Helvetica, sans-serif;
-
-}
+      /* background: rgba(0, 0, 255, 0.811); */
+      color: white;
+      height: 5vh;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      padding-left: 2.5vw;
+      font-family: Helvetica, sans-serif;
+    
+      background: linear-gradient(
+    90deg,
+    rgba(40, 30, 80, 0.85),
+    rgba(60, 40, 120, 0.85)
+  );  
+  }
 
 nav ul {
     list-style-type: none;
