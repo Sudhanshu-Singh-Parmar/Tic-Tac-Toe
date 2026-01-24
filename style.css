@@ -15,6 +15,8 @@ nav {
     justify-content: flex-start;
     align-items: center;
     padding-left: 2.5vw;
+    font-family: Helvetica, sans-serif;
+
 }
 
 nav ul {
@@ -22,7 +24,7 @@ nav ul {
 }
 
 main {
-    background-image: url("./items/bimg.png");
+    background-image: url("./items/bimg.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -65,11 +67,21 @@ main {
     border-right: 0.4vw solid white;
     border-left: none;
 }
-.b-right-none {
+/* border top none */
+.bt-n {
+    border-top: none;
+}
+/* border bottom none */
+.bb-n {
+    border-bottom: none;
+}
+/* border right none */
+.br-n {
     border-right: none;
 }
-.b-bottom-none {
-    border-bottom: none;
+/* border left none */
+.bl-n {
+    border-left: none;
 }
 
 .btn {
@@ -104,6 +116,7 @@ main {
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
+    font-family: URW Chancery L, cursive;
 }
 
 .c-right h2 {
@@ -112,8 +125,10 @@ main {
 }
 
 .c-right .turn {
+    display: inline-block;
     margin-right: 1.34vw;
     font-size: 2vw;
+    width: 16vw;
 }
 
 .reset {
@@ -149,15 +164,19 @@ main {
         padding: 0vw;
         font-size: 10vw;
     }
+    .c-right {
+        align-items: center;
+    }
     .c-right h2 {
         font-size: 5vw;
         margin-bottom: 2.2vw;
     }
     .c-right .turn {
-        font-size: 3.5vw;
+        font-size: 4vw;
+        width: 30vw;
     }
     .reset {
-        font-size: 4.5vw;
+        font-size: 5vw;
     }
 }
 

@@ -120,7 +120,7 @@ function handleClick(e) {
     return;
   }
   if (isDraw()) {
-    turnSpan.textContent = "It's a DRAW!";
+    turnSpan.textContent = "It's a DRAW !!!";
     return;
   }
 
